@@ -1,0 +1,1 @@
+![](https://github.com/podgorski/app_grupou/blob/main/assets/logo.png)
